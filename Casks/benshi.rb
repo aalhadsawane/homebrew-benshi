@@ -5,11 +5,11 @@ cask "benshi" do
   url "https://github.com/aalhadsawane/benshi/releases/download/v#{version}/Benshi.zip",
       verified: "github.com/aalhadsawane/benshi/"
   name "Benshi"
-  desc "Live captions for anything your Mac plays, with selectable on-device models"
+  desc "Live captions for everything you watch, with selectable on-device models"
   homepage "https://github.com/aalhadsawane/benshi"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Benshi.app"
 
